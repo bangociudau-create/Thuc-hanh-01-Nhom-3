@@ -1,0 +1,1 @@
+    print("Chào mừng bạn đến với thế giới Python trên Notepad++!")
